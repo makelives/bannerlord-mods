@@ -1,0 +1,11 @@
+"workshopitem"
+{
+	"appid"		"261550"
+	"publishedfileid"		"3733313106"
+	"contentfolder"		"E:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\TurbulentDays"
+	"previewfile"		"E:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\TurbulentDays\\TurbulentDays.png"
+	"visibility"		"0"
+	"title"		"Turbulent Days / 乱世已至"
+	"description"		"开局即是乱世。\n\n所有城市忠诚度降至10，每个王国随机一个城市被叛军占领。配合 RebelArmy（起义军）mod 使用效果更佳——低忠诚度城市将不断刷出起义军，大陆群雄并起、天下大乱。\n\n核心机制：\n- 新游戏开始时，所有城镇忠诚度设为10\n- 每个王国随机一个城市立即叛乱，被叛军家族占领\n- 低忠诚度促使更多叛乱事件\n- v1.0 | 兼容游戏版本v1.3.15"
+	"changenote"		"v1.0 初始版本 - 开局降忠诚、每王国随机一城叛乱"
+}

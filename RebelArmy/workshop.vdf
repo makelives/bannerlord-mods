@@ -1,0 +1,11 @@
+"workshopitem"
+{
+	"appid"		"261550"
+	"publishedfileid"		"3733296092"
+	"contentfolder"		"E:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\RebelArmy"
+	"previewfile"		"E:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\RebelArmy\\RebelArmy.png"
+	"visibility"		"0"
+	"title"		"Rebel Army / 起义军"
+	"description"		"当城镇忠诚度低于24时，居民揭竿而起组成起义军。起义军会主动攻击城镇所属阵营的商队、村民和领主部队——弱则追击、强则逃离。\n\n核心机制：\n- 忠诚度<24触发，每日概率生成（1%起逐日+5%）\n- 兵种来自城镇归属文化，1-6阶混编\n- 部队规模：忠诚度越低兵力越强（总阶级500~1000）\n- 每城最多3支起义军\n- v1.0 | 兼容游戏版本v1.3.15"
+	"changenote"		"v1.0 初始版本 - 起义军机制、AI主动狩猎、多阶兵种混编"
+}

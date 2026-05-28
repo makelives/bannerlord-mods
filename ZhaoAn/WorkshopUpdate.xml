@@ -1,0 +1,15 @@
+<Tasks>
+    <GetItem>
+        <ItemId Value="3731870115"/>
+    </GetItem>
+    <UpdateItem>
+        <ModuleFolder Value="E:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\ZhaoAn"/>
+        <ItemDescription Value="Zhao An - Recruit Bandits as Companions"/>
+        <Tags>
+            <Tag Value="Singleplayer"/>
+            <Tag Value="Troops"/>
+            <Tag Value="Utility"/>
+        </Tags>
+        <Visibility Value="Public"/>
+    </UpdateItem>
+</Tasks>
