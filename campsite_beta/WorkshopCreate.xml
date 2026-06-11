@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Tasks>
+  <CreateItem>
+    <ModuleFolder Value="E:\Program Files (x86)\Steam\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\Campsite_Beta"/>
+    <ItemDescription Value="流民营地 Campsite Beta v1.0.0
+
+厌倦了千篇一律的帝国、瓦兰迪亚和巴旦尼亚？这个 Mod 带来一个全新的流民文化——战乱中失去家园的人们组成的独立派系。
+
+你可以自己建造城镇、城堡和村庄，从零开始建立一个属于流民的王国。流民拥有完整的兵种树、独特的文化特色和动态的建造费用系统。
+
+核心功能：
+• 流民文化 — 中式命名（两晋南北朝风格），完整 NPC 系统
+• 兵种树 — T1-T6 三线（近战/弩手/骑兵），双手斧+飞斧+偃月刀骑兵
+• 玩家定居点 — 自由建造城镇/城堡/村庄，强制流民文化
+• 动态费用 — 城镇递增（1万起），城堡半价，村庄固定1万
+• 战斗招募 — 劫匪随机混入流民兵，击败俘虏后招募
+• 建造时间 — 城镇7天/城堡7天/村庄3天（MCM可开启秒建）
+
+依赖 Mod：Harmony / ButterLib / UIExtenderEx / MCM v5
+
+基于 PlayerSettlement（BOTLANNER）开发
+汉化 &amp; 流民文化 &amp; AI 辅助开发：makelives"/>
+    <Tags>
+      <Tag Value="Singleplayer"/>
+    </Tags>
+    <Visibility Value="Public"/>
+  </CreateItem>
+</Tasks>

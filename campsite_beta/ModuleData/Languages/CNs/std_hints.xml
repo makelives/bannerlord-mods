@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="CNs" />
+    </tags>
+    <strings>
+        <string id="player_settlement_h_01" text="玩家定居点" />
+        <string id="player_settlement_h_02" text="不在活动的游戏中！" />
+        <string id="player_settlement_h_03" text="家族等级太低。需要 {TIER} 级" />
+        <string id="player_settlement_h_04" text="玩家定居点未启用" />
+        <string id="player_settlement_h_05" text="资金不足（{CURRENT_FUNDS}/{REQUIRED_FUNDS}）" />
+        <string id="player_settlement_h_06" text="建设中" />
+        <string id="player_settlement_h_07" text="无法建造城镇：{TOWN_REASON}{newline}{newline}无法建造城堡：{CASTLE_REASON}{newline}{newline}无法建造村庄：{VILLAGE_REASON}" />
+        <string id="player_settlement_h_08" text="已达到城镇最大建造数量" />
+        <string id="player_settlement_h_09" text="已达到城堡最大建造数量" />
+        <string id="player_settlement_h_10" text="已达到村庄最大建造数量" />
+        <string id="player_settlement_h_11" text="没有村庄可以归属的候选定居点" />
+        <string id="player_settlement_h_12" text="显示/隐藏玩家定居点建造选项" />
+        <string id="player_settlement_h_13" text="无法重建定居点：{REASON}" />
+    </strings>
+</base>

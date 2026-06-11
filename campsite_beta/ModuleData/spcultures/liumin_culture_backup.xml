@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SPCultures>
+  <Culture
+    id="liumin"
+    name="流民"
+    is_main_culture="true"
+    color="0xff793191"
+    color2="0xffFCDE90"
+    elite_basic_troop="NPCCharacter.liumin_t4_warrior"
+    basic_troop="NPCCharacter.liumin_t1_refugee"
+    melee_militia_troop="NPCCharacter.liumin_t2_militia"
+    ranged_militia_troop="NPCCharacter.liumin_t3_rebel"
+    melee_elite_militia_troop="NPCCharacter.liumin_t5a_warrior"
+    ranged_elite_militia_troop="NPCCharacter.liumin_t5b_archer"
+    can_have_settlement="true"
+    villager_party_template="PartyTemplate.villager_empire_template"
+    default_party_template="PartyTemplate.kingdom_hero_party_empire_template"
+    settlement_patrol_template_level_1="PartyTemplate.patrol_party_empire_template_level_1"
+    settlement_patrol_template_level_2="PartyTemplate.patrol_party_empire_template_level_2"
+    settlement_patrol_template_level_3="PartyTemplate.patrol_party_empire_template_level_3"
+    militia_party_template="PartyTemplate.militia_empire_template"
+    rebels_party_template="PartyTemplate.rebels_empire_template"
+    vassal_reward_party_template="PartyTemplate.vassal_reward_troops_empire"
+    prosperity_bonus="1"
+    encounter_background_mesh="encounter_empire"
+    faction_banner_key="11.4.123.4345.4345.764.764.1.0.0.163.0.5.512.512.764.764.1.0.0"
+    text="流民是战乱中失去家园的人们。他们来自不同的部族和城邦，在乱世中聚集在一起，形成了一个独特的新群体。他们不相信旧贵的统治，认为每个人都有权在新的土地上建立自己的家园。他们的战斗技巧来自于生存的本能，虽然装备简陋，但团结的力量使他们能够与任何强权抗衡。"
+    tournament_master="NPCCharacter.tournament_master_empire"
+    villager="NPCCharacter.villager_empire"
+    caravan_master="NPCCharacter.caravan_master_empire"
+    caravan_guard="NPCCharacter.caravan_guard_empire"
+    veteran_caravan_guard="NPCCharacter.veteran_caravan_guard_empire"
+    prison_guard="NPCCharacter.prison_guard_empire"
+    guard="NPCCharacter.guard_empire"
+    blacksmith="NPCCharacter.blacksmith_empire"
+    weaponsmith="NPCCharacter.weaponsmith_empire"
+    townswoman="NPCCharacter.townswoman_empire"
+    townswoman_infant="NPCCharacter.townswoman_infant_empire"
+    townswoman_child="NPCCharacter.townswoman_child_empire"
+    townswoman_teenager="NPCCharacter.townswoman_teenager_empire"
+    townsman="NPCCharacter.townsman_empire"
+    townsman_infant="NPCCharacter.townsman_infant_empire"
+    townsman_child="NPCCharacter.townsman_child_empire"
+    village_woman="NPCCharacter.village_woman_empire"
+    villager_male_child="NPCCharacter.villager_child_empire"
+    villager_male_teenager="NPCCharacter.villager_teenager_empire"
+    villager_female_child="NPCCharacter.village_woman_child_empire"
+    villager_female_teenager="NPCCharacter.village_woman_teenager_empire"
+    townsman_teenager="NPCCharacter.townsman_teenager_empire"
+    ransom_broker="NPCCharacter.ransom_broker_empire"
+    gangleader_bodyguard="NPCCharacter.gangleader_bodyguard_liumin"
+    merchant_notary="NPCCharacter.merchant_notary_liumin"
+    artisan_notary="NPCCharacter.artisan_notary_liumin"
+    preacher_notary="NPCCharacter.preacher_notary_liumin"
+    rural_notable_notary="NPCCharacter.rural_notable_notary_liumin"
+    shop_worker="NPCCharacter.shop_worker_empire"
+    tavernkeeper="NPCCharacter.tavernkeeper_empire"
+    taverngamehost="NPCCharacter.taverngamehost_empire"
+    musician="NPCCharacter.musician_empire"
+    tavern_wench="NPCCharacter.tavern_wench_empire"
+    armorer="NPCCharacter.armorer_empire"
+    horseMerchant="NPCCharacter.horseMerchant_empire"
+    barber="NPCCharacter.barber_empire"
+    merchant="NPCCharacter.merchant_empire"
+    beggar="NPCCharacter.beggar_empire"
+    female_beggar="NPCCharacter.female_beggar_empire"
+    female_dancer="NPCCharacter.female_dancer_empire"
+    default_battle_equipment_roster="EquipmentRoster.emp_civ_template_default"
+    default_civilian_equipment_roster="EquipmentRoster.emp_civ_template_default"
+    default_stealth_equipment_roster="EquipmentRoster.default_stealth_equipment_roster"
+    duel_preset_equipment_roster="EquipmentRoster.emp_duel_preset_template"
+    marriage_bride_equipment_roster="EquipmentRoster.marriage_female_emp_cutscene_template"
+    board_game_type="Tablut"
+    default_character_creation_body_property="BodyProperty.default_character_creation_body_property_empire"
+    start_point_position_x="557.95"
+    start_point_position_y="379.08">
+    <caravan_party_templates>
+      <caravan_party_template
+        id="PartyTemplate.caravan_template_empire" />
+    </caravan_party_templates>
+    <elite_caravan_party_templates>
+      <caravan_party_template
+        id="PartyTemplate.elite_caravan_template_empire" />
+    </elite_caravan_party_templates>
+    <available_ship_hulls></available_ship_hulls>
+    <vassal_reward_items>
+      <item
+        id="Item.justicier_2hsword" />
+    </vassal_reward_items>
+    <banner_bearer_replacement_weapons>
+      <item
+        id="Item.iron_spatha_sword_t2" />
+      <item
+        id="Item.empire_sword_1_t2" />
+      <item
+        id="Item.empire_sword_2_t3" />
+      <item
+        id="Item.empire_sword_6_t5" />
+    </banner_bearer_replacement_weapons>
+    <default_policies>
+      <policy
+        id="policy_senate" />
+    </default_policies>
+    <tournament_team_templates_one_participant>
+      <template
+        name="NPCCharacter.tournament_template_empire_one_participant_set_v1" />
+    </tournament_team_templates_one_participant>
+    <tournament_team_templates_two_participant>
+      <template
+        name="NPCCharacter.tournament_template_empire_two_participant_set_v1" />
+      <template
+        name="NPCCharacter.tournament_template_empire_two_participant_set_v2" />
+      <template
+        name="NPCCharacter.tournament_template_empire_two_participant_set_v3" />
+    </tournament_team_templates_two_participant>
+    <tournament_team_templates_four_participant>
+      <template
+        name="NPCCharacter.tournament_template_empire_four_participant_set_v1" />
+      <template
+        name="NPCCharacter.tournament_template_empire_four_participant_set_v2" />
+      <template
+        name="NPCCharacter.tournament_template_empire_four_participant_set_v3" />
+    </tournament_team_templates_four_participant>
+    <basic_mercenary_troops>
+      <template
+        name="NPCCharacter.eastern_mercenary" />
+      <template
+        name="NPCCharacter.western_mercenary" />
+      <template
+        name="NPCCharacter.sword_sisters_sister_t3" />
+    </basic_mercenary_troops>
+    <notable_templates>
+      <template name="NPCCharacter.spc_notable_liumin_0" />
+      <template name="NPCCharacter.spc_notable_liumin_0b" />
+      <template name="NPCCharacter.spc_notable_liumin_1" />
+      <template name="NPCCharacter.spc_notable_liumin_1b" />
+      <template name="NPCCharacter.spc_notable_liumin_2" />
+      <template name="NPCCharacter.spc_notable_liumin_2b" />
+      <template name="NPCCharacter.spc_notable_liumin_3" />
+      <template name="NPCCharacter.spc_notable_liumin_3b" />
+      <template name="NPCCharacter.spc_notable_liumin_4" />
+      <template name="NPCCharacter.spc_notable_liumin_4b" />
+    </notable_templates>
+    <male_names>
+      <name name="安" />
+      <name name="平" />
+      <name name="康" />
+      <name name="盛" />
+      <name name="德" />
+      <name name="仁" />
+      <name name="勇" />
+      <name name="信" />
+      <name name="义" />
+      <name name="和" />
+      <name name="忠" />
+      <name name="敬" />
+      <name name="让" />
+      <name name="谦" />
+      <name name="温" />
+      <name name="恭" />
+      <name name="俭" />
+      <name name="文和" />
+      <name name="世荣" />
+      <name name="元庆" />
+      <name name="之敬" />
+      <name name="子良" />
+      <name name="伯安" />
+      <name name="叔达" />
+      <name name="仲明" />
+      <name name="季通" />
+      <name name="幼仁" />
+      <name name="长孙" />
+      <name name="怀远" />
+      <name name="道成" />
+    </male_names>
+    <female_names>
+      <name name="道韫" />
+      <name name="令仪" />
+      <name name="若兰" />
+      <name name="婉贞" />
+      <name name="淑慧" />
+      <name name="文姬" />
+      <name name="妙音" />
+      <name name="惠风" />
+      <name name="兰芳" />
+      <name name="玉华" />
+      <name name="琼芝" />
+      <name name="瑶琴" />
+      <name name="素月" />
+      <name name="碧云" />
+      <name name="紫烟" />
+      <name name="秋霜" />
+      <name name="春雪" />
+      <name name="灵芝" />
+      <name name="玄芝" />
+      <name name="令姜" />
+      <name name="柔之" />
+      <name name="静之" />
+      <name name="慧娘" />
+      <name name="秀娘" />
+      <name name="容姬" />
+      <name name="媛姬" />
+      <name name="德容" />
+      <name name="德芳" />
+      <name name="元姬" />
+      <name name="永姬" />
+    </female_names>
+    <clan_names>
+      <name name="王家" />
+      <name name="谢家" />
+      <name name="桓家" />
+      <name name="庾家" />
+      <name name="郗家" />
+      <name name="顾家" />
+      <name name="刘家" />
+      <name name="萧家" />
+      <name name="陈家" />
+      <name name="沈家" />
+      <name name="陆家" />
+      <name name="崔家" />
+      <name name="卢家" />
+      <name name="郑家" />
+      <name name="裴家" />
+      <name name="柳家" />
+      <name name="韦家" />
+      <name name="诸葛家" />
+      <name name="陶家" />
+      <name name="张家" />
+    </clan_names>
+  </Culture>
+</SPCultures>
